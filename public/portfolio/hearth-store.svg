@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Georgia, serif"><rect width="800" height="600" fill="#e8dfd2"/><rect x="70" y="60" width="660" height="480" rx="10" fill="#faf5ec" stroke="#00000022"/><rect x="70" y="60" width="660" height="34" rx="10" fill="#e8dfd2"/><rect x="70" y="80" width="660" height="14" fill="#e8dfd2"/><circle cx="90" cy="77" r="5" fill="#ff6b5e"/><circle cx="108" cy="77" r="5" fill="#ffc542"/><circle cx="126" cy="77" r="5" fill="#3ccf6e"/>
+<text x="110" y="135" font-size="26" fill="#4a2f1c" font-weight="bold">Hearth</text>
+<path d="M520 125H560M590 125H630M660 125H690" stroke="#4a2f1c" stroke-width="3"/>
+<text x="110" y="215" font-size="42" fill="#4a2f1c" font-weight="bold">Furniture made</text><text x="110" y="262" font-size="42" fill="#4a2f1c" font-weight="bold">to be sat in.</text>
+<rect x="110" y="285" width="130" height="40" rx="4" fill="#4a2f1c"/><text x="175" y="311" text-anchor="middle" font-size="16" fill="#faf5ec" font-family="Arial">Shop now</text>
+<rect x="110" y="365" width="170" height="140" rx="6" fill="#d9b48a"/><rect x="305" y="365" width="170" height="140" rx="6" fill="#b5835a"/><rect x="500" y="365" width="190" height="140" rx="6" fill="#8d5f3b"/>
+<path d="M150 470V420H240V470M140 470H250M150 470V490M240 470V490" stroke="#4a2f1c" stroke-width="5" fill="none"/>
+<rect x="345" y="420" width="90" height="50" rx="6" fill="#4a2f1c"/><path d="M355 470V495M425 470V495" stroke="#4a2f1c" stroke-width="5"/>
+<circle cx="595" cy="440" r="36" fill="#faf5ec"/><path d="M595 476V500" stroke="#faf5ec" stroke-width="5"/>
+<circle cx="610" cy="190" r="80" fill="#d9b48a"/><rect x="560" y="210" width="100" height="14" fill="#4a2f1c"/><path d="M570 224V270M650 224V270" stroke="#4a2f1c" stroke-width="6"/></svg>
